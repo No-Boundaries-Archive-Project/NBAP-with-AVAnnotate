@@ -4,7 +4,7 @@
       "label": "2018 Donald McKayle Interview",
       "is_offline": false,
       "file_type": "Video",
-      "file_url": "https://noboundariesarchive.com/media/collectiveaccess/quicktime/8/38459_ca_object_representations_media_817_original.m4v",
+      "file_url": "https://no-boundaries-archive.tacc.utexas.edu/media/collectiveaccess/quicktime/8/38459_ca_object_representations_media_817_original.m4v",
       "duration": 0,
       "caption_set": [],
       "set_sort": []
@@ -23,7 +23,7 @@
           "url": "https://noboundariesarchive.com/Detail/objects/735",
           "children": [
             {
-              "text": "https://noboundariesarchive.com/Detail/objects/652"
+              "text": "https://no-boundaries-archive.tacc.utexas.edu/Detail/objects/652"
             }
           ]
         },
@@ -65,6 +65,6 @@
   "rights_statement": "https://rightsstatements.org/vocab/InC/1.0/",
   "created_at": "2026-03-01T19:33:34.090Z",
   "created_by": "DataMuseology",
-  "updated_at": "2026-03-22T19:52:33.525Z",
+  "updated_at": "2026-11-29T17:29:48.110Z",
   "updated_by": "DataMuseology"
 }
