@@ -4,7 +4,7 @@
       "label": "2015 Jaamil Olawale Kosoko Interview (1 of 2)",
       "is_offline": false,
       "file_type": "Video",
-      "file_url": "https://noboundariesarchive.com/media/collectiveaccess/quicktime/0/93379_ca_object_representations_media_11_original.m4v",
+      "file_url": "https://no-boundaries-archive.tacc.utexas.edu/media/collectiveaccess/quicktime/0/93379_ca_object_representations_media_11_original.m4v",
       "duration": 0,
       "caption_set": [],
       "set_sort": []
@@ -47,7 +47,7 @@
           "url": "https://noboundariesarchive.com/Detail/objects/735",
           "children": [
             {
-              "text": "https://noboundariesarchive.com/Detail/objects/11"
+              "text": "https://no-boundaries-archive.tacc.utexas.edu/Detail/objects/11"
             }
           ]
         },
@@ -74,7 +74,7 @@
           "url": "https://noboundariesarchive.com/Detail/objects/735",
           "children": [
             {
-              "text": "https://noboundariesarchive.com/Detail/objects/12"
+              "text": "https://no-boundaries-archive.tacc.utexas.edu/Detail/objects/12"
             }
           ]
         },
@@ -141,6 +141,6 @@
   "rights_statement": "https://rightsstatements.org/vocab/InC/1.0/",
   "created_at": "2026-03-01T19:45:07.504Z",
   "created_by": "DataMuseology",
-  "updated_at": "2026-03-01T21:11:30.572Z",
+  "updated_at": "2026-11-29T19:00:37.035Z",
   "updated_by": "DataMuseology"
 }
