@@ -4,7 +4,7 @@
       "label": "2018 Bebe Miller Interview (2 of 4)",
       "is_offline": false,
       "file_type": "Video",
-      "file_url": "https://noboundariesarchive.com/media/collectiveaccess/quicktime/0/88315_ca_object_representations_media_3_original.m4v",
+      "file_url": "https://no-boundaries-archive.tacc.utexas.edu/media/collectiveaccess/quicktime/0/88315_ca_object_representations_media_3_original.m4v",
       "duration": 0,
       "caption_set": [],
       "set_sort": []
@@ -13,7 +13,7 @@
       "label": "2018 Bebe Miller Interview (3 of 4)",
       "is_offline": false,
       "file_type": "Video",
-      "file_url": "https://noboundariesarchive.com/media/collectiveaccess/quicktime/0/92983_ca_object_representations_media_4_original.m4v",
+      "file_url": "https://no-boundaries-archive.tacc.utexas.edu/media/collectiveaccess/quicktime/0/92983_ca_object_representations_media_4_original.m4v",
       "duration": 0,
       "caption_set": [],
       "set_sort": []
@@ -22,7 +22,7 @@
       "label": "2018 Bebe Miller Interview (4 of 4)",
       "is_offline": false,
       "file_type": "Video",
-      "file_url": "https://noboundariesarchive.com/media/collectiveaccess/quicktime/7/36854_ca_object_representations_media_722_original.m4v",
+      "file_url": "https://no-boundaries-archive.tacc.utexas.edu/media/collectiveaccess/quicktime/7/36854_ca_object_representations_media_722_original.m4v",
       "duration": 0,
       "caption_set": [],
       "set_sort": []
@@ -31,7 +31,7 @@
       "label": "2018 Bebe Miller Interview (1 of 4)",
       "is_offline": false,
       "file_type": "Video",
-      "file_url": "https://noboundariesarchive.com/media/collectiveaccess/quicktime/0/85901_ca_object_representations_media_2_original.m4v",
+      "file_url": "https://no-boundaries-archive.tacc.utexas.edu/media/collectiveaccess/quicktime/0/85901_ca_object_representations_media_2_original.m4v",
       "duration": 0,
       "caption_set": [],
       "set_sort": []
@@ -65,7 +65,7 @@
           "url": "https://noboundariesarchive.com/Detail/objects/735",
           "children": [
             {
-              "text": "https://noboundariesarchive.com/Detail/objects/2"
+              "text": "https://no-boundaries-archive.tacc.utexas.edu/Detail/objects/2"
             }
           ]
         },
@@ -92,7 +92,7 @@
           "url": "https://noboundariesarchive.com/Detail/objects/735",
           "children": [
             {
-              "text": "https://noboundariesarchive.com/Detail/objects/3"
+              "text": "https://no-boundaries-archive.tacc.utexas.edu/Detail/objects/3"
             }
           ]
         },
@@ -131,7 +131,7 @@
           "url": "https://noboundariesarchive.com/Detail/objects/735",
           "children": [
             {
-              "text": "https://noboundariesarchive.com/Detail/objects/4"
+              "text": "https://no-boundaries-archive.tacc.utexas.edu/Detail/objects/4"
             }
           ]
         },
@@ -170,7 +170,7 @@
           "url": "https://noboundariesarchive.com/Detail/objects/735",
           "children": [
             {
-              "text": "https://noboundariesarchive.com/Detail/objects/662"
+              "text": "https://no-boundaries-archive.tacc.utexas.edu/Detail/objects/662"
             }
           ]
         },
@@ -231,6 +231,6 @@
   "rights_statement": "https://rightsstatements.org/vocab/InC/1.0/",
   "created_at": "2026-04-19T22:03:14.962Z",
   "created_by": "DataMuseology",
-  "updated_at": "2026-04-19T22:12:51.968Z",
+  "updated_at": "2026-11-29T18:57:58.544Z",
   "updated_by": "DataMuseology"
 }
